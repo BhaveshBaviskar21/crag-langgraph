@@ -58,7 +58,7 @@ run.ps1                    Windows helper for setup / run / test
 ### 1. Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/BhaveshBaviskar21/crag-langgraph
 cd crag-langgraph
 
 python -m venv .venv
