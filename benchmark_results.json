@@ -1,0 +1,252 @@
+{
+  "ingest": {
+    "chunks": 2,
+    "embed_tokens": 324,
+    "seconds": 2.7468217997811735,
+    "cost": 6.480000000000001e-06
+  },
+  "rows": [
+    {
+      "category": "kb",
+      "question": "How does CRAG decide whether to use web search?",
+      "path": "kb",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "generate"
+      ],
+      "total_s": 3.338735199999064,
+      "node_s": {
+        "retrieve": 0.5783675001002848,
+        "grade_documents": 1.4687532996758819,
+        "generate": 1.2913903002627194
+      },
+      "input_tokens": 904,
+      "output_tokens": 55,
+      "kept_docs": 1,
+      "cost": 0.00016881999999999997,
+      "answer": "CRAG decides to use web search if none of the retrieved documents are relevant to the user's question after grading. Before conducting the web search, the original question is rewritten into a keyword-rich query optimized for search engines."
+    },
+    {
+      "category": "kb",
+      "question": "Why does CRAG rewrite the question before searching the web?",
+      "path": "kb",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "generate"
+      ],
+      "total_s": 3.1753997998312116,
+      "node_s": {
+        "retrieve": 0.5429038000293076,
+        "grade_documents": 1.0840293997898698,
+        "generate": 1.5481839003041387
+      },
+      "input_tokens": 907,
+      "output_tokens": 64,
+      "kept_docs": 1,
+      "cost": 0.00017469,
+      "answer": "CRAG rewrites the question into a keyword-rich query optimized for search engines to improve the relevance and effectiveness of the web search results. This optimization helps ensure that the search engine can better understand and match the user's intent, leading to more pertinent information being retrieved."
+    },
+    {
+      "category": "kb",
+      "question": "Which nodes make up the LangGraph CRAG workflow?",
+      "path": "kb",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "generate"
+      ],
+      "total_s": 2.8857207000255585,
+      "node_s": {
+        "retrieve": 0.8080806997604668,
+        "grade_documents": 0.9340916001237929,
+        "generate": 1.1432270002551377
+      },
+      "input_tokens": 904,
+      "output_tokens": 39,
+      "kept_docs": 1,
+      "cost": 0.00015921999999999998,
+      "answer": "The nodes that make up the LangGraph CRAG workflow are: retrieve, grade_documents, rewrite_query, web_search, and generate."
+    },
+    {
+      "category": "kb",
+      "question": "What does stream_mode='updates' do in LangGraph astream?",
+      "path": "kb",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "generate"
+      ],
+      "total_s": 2.8996816002763808,
+      "node_s": {
+        "retrieve": 0.4694608999416232,
+        "grade_documents": 0.9514455003663898,
+        "generate": 1.4786060997284949
+      },
+      "input_tokens": 871,
+      "output_tokens": 59,
+      "kept_docs": 1,
+      "cost": 0.00016633,
+      "answer": "In LangGraph, setting stream_mode=\"updates\" for astream yields each node's state update as soon as that node finishes processing. This allows for real-time streaming of progress to a client using Server-Sent Events (SSE)."
+    },
+    {
+      "category": "kb",
+      "question": "What is a reducer like operator.add used for in LangGraph state?",
+      "path": "kb",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "generate"
+      ],
+      "total_s": 3.1257275003008544,
+      "node_s": {
+        "retrieve": 0.5135770002380013,
+        "grade_documents": 1.1371760996989906,
+        "generate": 1.4746771003119648
+      },
+      "input_tokens": 871,
+      "output_tokens": 67,
+      "kept_docs": 1,
+      "cost": 0.00017113,
+      "answer": "In LangGraph, a reducer like operator.add is used to attach to a state field so that updates to that field are appended rather than overwritten. This allows for cumulative updates to the state, enabling the application to maintain a history of changes rather than just the most recent one."
+    },
+    {
+      "category": "web",
+      "question": "Who won the 2022 FIFA World Cup final and what was the score?",
+      "path": "web",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "web_search",
+        "generate"
+      ],
+      "total_s": 7.32250119978562,
+      "node_s": {
+        "retrieve": 0.3603042997419834,
+        "grade_documents": 0.937368200160563,
+        "rewrite_query": 0.8118668999522924,
+        "web_search": 4.139188699889928,
+        "generate": 1.0735504999756813
+      },
+      "input_tokens": 1767,
+      "output_tokens": 59,
+      "kept_docs": 3,
+      "cost": 0.01630077,
+      "answer": "Argentina won the 2022 FIFA World Cup final, defeating France. The score was 3-3 after extra time, and Argentina won 4-2 in the penalty shootout."
+    },
+    {
+      "category": "web",
+      "question": "What is the boiling point of water at the top of Mount Everest?",
+      "path": "web",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "web_search",
+        "generate"
+      ],
+      "total_s": 7.951876899693161,
+      "node_s": {
+        "retrieve": 0.8534979997202754,
+        "grade_documents": 1.091659199912101,
+        "rewrite_query": 0.747301600407809,
+        "web_search": 3.876119500026107,
+        "generate": 1.383048199582845
+      },
+      "input_tokens": 1668,
+      "output_tokens": 55,
+      "kept_docs": 3,
+      "cost": 0.01628348,
+      "answer": "The boiling point of water at the top of Mount Everest, which is at an elevation of 8,848 meters, is approximately 70 \u00b0C (158 \u00b0F)."
+    },
+    {
+      "category": "web",
+      "question": "What is the population of Tokyo?",
+      "path": "web",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "web_search",
+        "generate"
+      ],
+      "total_s": 7.9911473002284765,
+      "node_s": {
+        "retrieve": 0.807933900039643,
+        "grade_documents": 1.0558834001421928,
+        "rewrite_query": 0.798813299741596,
+        "web_search": 3.413079300429672,
+        "generate": 1.915139699820429
+      },
+      "input_tokens": 1654,
+      "output_tokens": 71,
+      "kept_docs": 3,
+      "cost": 0.01629084,
+      "answer": "As of October 1, 2023, the population of Tokyo is approximately 14.05 million residents. The Greater Tokyo Area, which includes Tokyo and parts of six neighboring prefectures, is estimated to have around 33 million residents as of 2025."
+    },
+    {
+      "category": "web",
+      "question": "Who wrote the novel One Hundred Years of Solitude?",
+      "path": "web",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "web_search",
+        "generate"
+      ],
+      "total_s": 7.173626999836415,
+      "node_s": {
+        "retrieve": 0.8240334000438452,
+        "grade_documents": 1.3953305999748409,
+        "rewrite_query": 1.045251099858433,
+        "web_search": 2.910806399770081,
+        "generate": 0.9979711002670228
+      },
+      "input_tokens": 1280,
+      "output_tokens": 36,
+      "kept_docs": 3,
+      "cost": 0.01621382,
+      "answer": "The novel One Hundred Years of Solitude was written by Gabriel Garc\u00eda M\u00e1rquez."
+    },
+    {
+      "category": "web",
+      "question": "What is the speed of light in a vacuum in km/s?",
+      "path": "web",
+      "trace": [
+        "retrieve",
+        "grade_documents",
+        "rewrite_query",
+        "web_search",
+        "generate"
+      ],
+      "total_s": 13.932590499985963,
+      "node_s": {
+        "retrieve": 0.48432180006057024,
+        "grade_documents": 2.1075989003293216,
+        "rewrite_query": 0.6215123999863863,
+        "web_search": 4.864854899700731,
+        "generate": 5.8536598002538085
+      },
+      "input_tokens": 1784,
+      "output_tokens": 39,
+      "kept_docs": 3,
+      "cost": 0.016291260000000002,
+      "answer": "The speed of light in a vacuum is approximately 299,792 kilometers per second (km/s)."
+    }
+  ],
+  "concurrency": {
+    "n": 5,
+    "wall_s": 4.373546599876136,
+    "qps": 1.1432369327313459,
+    "sequential_s": 15.42526480043307
+  },
+  "prices": {
+    "chat_input_per_1m": 0.15,
+    "chat_output_per_1m": 0.6,
+    "embedding_per_1m": 0.02,
+    "tavily_per_search": 0.016
+  }
+}

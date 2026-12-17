@@ -1,0 +1,16 @@
+Corrective Retrieval-Augmented Generation (CRAG)
+
+CRAG is a technique that improves the robustness of retrieval-augmented generation.
+After documents are retrieved from a vector store, a lightweight evaluator grades each
+document for relevance to the user's question. Irrelevant documents are discarded.
+
+If none of the retrieved documents are relevant, CRAG falls back to an external web
+search. Before searching, the original question is rewritten into a keyword-rich query
+optimized for search engines. The final answer is always generated for the user's
+original question, grounded in whichever context survived: knowledge-base chunks or
+web results.
+
+This service implements CRAG with LangGraph. The graph nodes are: retrieve,
+grade_documents, rewrite_query, web_search and generate. Chroma is used as the vector
+store, OpenAI models are used for embeddings, grading and generation, and Tavily is
+used for web search.

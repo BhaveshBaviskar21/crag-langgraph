@@ -1,0 +1,11 @@
+LangGraph notes
+
+LangGraph is a library for building stateful, multi-step applications with LLMs as
+graphs. Each node is a function that receives the current state and returns a partial
+update. Edges connect nodes, and conditional edges choose the next node at runtime
+based on the state. A reducer such as operator.add can be attached to a state field so
+that updates are appended rather than overwritten.
+
+Compiled graphs support invoke, ainvoke and astream. With stream_mode="updates", astream
+yields each node's state update as soon as that node finishes, which makes it easy to
+stream progress to a client using Server-Sent Events (SSE).
